@@ -2,7 +2,7 @@
 
 BookStore Catalog Service – a Spring Boot REST API for managing the book catalog.
 
-[![Commit Stage](https://github.com/vb-book-shop/bs-catalog-service/actions/workflows/commit-stage.yml/badge.svg)](https://github.com/vb-book-shop/bs-catalog-service/actions/workflows/commit-stage.yml)
+[![Commit Stage](https://github.com/vlad-sidius/bs-catalog-service/actions/workflows/commit-stage.yml/badge.svg)](https://github.com/vlad-sidius/bs-catalog-service/actions/workflows/commit-stage.yml)
 
 ## 🛠 Tech Stack
 
